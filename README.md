@@ -133,6 +133,7 @@ Once the transfer completes, a command prompt should appear with the OS volume d
 
 | Situation | What happens |
 |---|---|
+| Network Unlock is configured | Plug target to wired network to avoid PIN prompt, deliver exploit through EFI/Recovery partitions instead of USB/PXE |
 | BitLocker configured with a **PIN** you know | Type the PIN as usual and press Enter |
 | Blue screen, no PIN | Double check that you are using the correct boot manager: if the target's boot manager is signed by PCA 2011, use the 2011-signed boot manager provided in this repo. Otherwise, use the one signed by CA 2023. |
 | USB-C / Thunderbolt only | Use a USB-C drive or USB-Ethernet adapter (for PXE) |
