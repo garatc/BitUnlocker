@@ -42,8 +42,8 @@ move BCD_modded BCD
 ```
 
 Place the resulting `BCD` file in the appropriate location depending on your method:
-- **USB:** `USB/EFI/Microsoft/Boot/BCD`
-- **PXE:** `TFTP-root/Boot/BCD`
+- **USB:** `/EFI/Microsoft/Boot/BCD`
+- **PXE:** `/Boot/BCD`
 
 ### 3. Check target boot manager signature
 
